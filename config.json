@@ -1,0 +1,57 @@
+{
+  "name": "CareerPulse",
+  "subtitle": "US Workforce & Employment Intelligence",
+  "domain": "Workforce",
+  "group": "market",
+  "fields": {
+    "month": "TEXT",
+    "market": "TEXT",
+    "state": "TEXT",
+    "industry": "TEXT",
+    "employment": "INTEGER",
+    "labor_force": "INTEGER",
+    "annual_wage": "REAL"
+  },
+  "labels": [
+    "Illinois • Technology",
+    "Texas • Technology",
+    "California • Healthcare",
+    "New York • Finance",
+    "Florida • Healthcare",
+    "Ohio • Manufacturing"
+  ],
+  "metrics": [
+    [
+      "Employment",
+      "employment",
+      "sum",
+      ""
+    ],
+    [
+      "Unemployment rate",
+      "unemployment",
+      "unemployment",
+      "%"
+    ],
+    [
+      "Weighted annual wage",
+      "wage",
+      "wage",
+      "$"
+    ],
+    [
+      "Employment growth",
+      "growth",
+      "growth",
+      "%"
+    ]
+  ],
+  "main": "employment",
+  "compare": "wage",
+  "scenario": "workforce",
+  "tools": "Python • SQL • Power BI/Tableau-ready CSV • REST API example",
+  "objective": "Compare employment trends, wage benchmarks and geographic opportunities and forecast employment.",
+  "source": "Synthetic state-industry monthly labor-market records. BLS public API is a possible source for future data integrations; included optional fetch example uses a user-selected BLS series.",
+  "limitation": "Employment is a snapshot, not a count of job vacancies. Market rows represent fictional non-overlapping cohorts; never sum across periods. Wages are modeled annual averages, weighted by employment.",
+  "color": "#2563eb"
+}
